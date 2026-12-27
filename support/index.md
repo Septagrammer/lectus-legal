@@ -4,6 +4,7 @@ Lectus is a book reader for iPhone that can read your books aloud with voices ge
 
 ## Getting started
 
+- No book yet? Tap **Try a Sample Book** in the empty Library to add Alice's Adventures in Wonderland.
 - Tap **+** in the Library to import a book from Files. Lectus opens EPUB, FB2, TXT, RTF, HTML and PDF files.
 - You can also share a book to Lectus from Files, Mail or Safari.
 - Open a book and switch between **Read** and **Listen** at the top of the reader.
