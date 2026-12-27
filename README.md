@@ -1,6 +1,6 @@
 # lectus-legal
 
-Public legal pages for Lectus, published with GitHub Pages at
+Public support and legal pages for Lectus, published with GitHub Pages at
 https://septagrammer.github.io/lectus-legal/
 
 `privacy/index.md` is an unchanged copy of `shared/legal/privacy-policy.md`
