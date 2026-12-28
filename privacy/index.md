@@ -45,4 +45,4 @@ If this policy changes, the updated version will be published at https://septagr
 
 ## Contact
 
-If you have questions about this policy, open an issue at https://github.com/Septagrammer/lectus-legal/issues
+If you have questions about this policy, email septa.support@icloud.com or open an issue at https://github.com/Septagrammer/lectus-legal/issues

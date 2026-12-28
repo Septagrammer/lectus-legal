@@ -27,4 +27,6 @@ Your library can sync between your devices through your own iCloud account. Lect
 
 ## Contact
 
-Report a problem or ask a question by [opening an issue](https://github.com/Septagrammer/lectus-legal/issues). Please do not include personal information in a public issue.
+Email [septa.support@icloud.com](mailto:septa.support@icloud.com) with any question or problem. Please mention Lectus and your iPhone and iOS version.
+
+You can also [open an issue](https://github.com/Septagrammer/lectus-legal/issues); issues are public, so do not include personal information there.
